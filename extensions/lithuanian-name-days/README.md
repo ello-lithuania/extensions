@@ -18,6 +18,6 @@ See who celebrates a name day (*vardadienis*) today, tomorrow and during the nex
 All 366 days (including Feb 29) are bundled with the extension; no network access is needed.
 
 - **Data** (`src/data/*.json`): Lithuanian Wikipedia (name day sections of the day articles, 2026-10-30), cross-checked with day.lt and tv3.lt. Compiled by [dovanasuvardu.lt](https://dovanasuvardu.lt/vardadieniai/) and published at <https://github.com/ello-lithuania/lietuviski-vardadieniai> under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `LICENSE-DATA`). Where calendars disagree on rare names, the Wikipedia list is followed.
-- **Code**: MIT, see `LICENSE`.
+- **Code**: MIT, under the license of the [raycast/extensions](https://github.com/raycast/extensions) repository.
 
 Author: KokybiskaSvetaine.lt (Justas Arbatauskis), info@kokybiskasvetaine.lt
